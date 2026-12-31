@@ -34,7 +34,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for proposed changes and manual checks. R
 
 ## License and educational content
 
-A source-code license has not yet been confirmed by the maintainer. Public visibility alone does not grant permission to redistribute or modify this project. Educational texts, audio, images and PDFs may have separate rights holders; obtain permission before redistribution.
+Project-owned software and associated software documentation are licensed under the [MIT License](LICENSE). Third-party code, educational texts, audio, images and PDFs are not covered by this grant and retain their own terms. See [Content and third-party rights](CONTENT-RIGHTS.md) before redistribution.
 
 ## О проекте
 
