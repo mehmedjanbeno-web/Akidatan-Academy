@@ -11,4 +11,4 @@ Propose changes through GitHub issues and pull requests. Use a separate branch, 
 - Verify profile synchronization and avatar uploads with test accounts only.
 - Do not change production API endpoints or deploy directly from a documentation branch.
 
-The source-code license is pending confirmation; contact the maintainer before distributing modified versions.
+Contributions to project-owned software are expected to be compatible with the [MIT License](LICENSE). Only submit work you have the right to license. See [CONTENT-RIGHTS.md](CONTENT-RIGHTS.md) for exclusions.
